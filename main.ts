@@ -5,7 +5,7 @@ import { writeFileSync, chmodSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const SENTENCE =
-  "The bus driver still keeps your umbrella taped by his dashboard with a note that says 'for the girl who gave up her seat,' and every day at your stop he glances in the mirror, hoping today you climb aboard and find out the girl was you.";
+  "Somewhere out there, a stranger still tells the story of the rainy Tuesday you gave up your seat and your umbrella — and in their version you are taller, calmer, and somehow better dressed.";
 
 function main(): void {
   if (SENTENCE.length > 280) {
